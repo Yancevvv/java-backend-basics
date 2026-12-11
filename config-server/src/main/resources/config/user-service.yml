@@ -1,0 +1,3 @@
+app:
+  greeting: "Привет из Config Server!"
+  max-retry: 3

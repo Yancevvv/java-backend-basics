@@ -1,0 +1,3 @@
+app:
+  email-subject-prefix: "[ConfigServer] "
+  retry-delay-ms: 1000
