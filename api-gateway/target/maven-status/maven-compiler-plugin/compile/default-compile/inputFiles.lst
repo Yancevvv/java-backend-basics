@@ -1,2 +1,2 @@
-D:\Project\java-backend-basics_7\java-backend-basics\api-gateway\src\main\java\org\example\gateway\ApiGatewayApplication.java
-D:\Project\java-backend-basics_7\java-backend-basics\api-gateway\src\main\java\org\example\gateway\FallbackController.java
+/workspaces/java-backend-basics/api-gateway/src/main/java/org/example/gateway/ApiGatewayApplication.java
+/workspaces/java-backend-basics/api-gateway/src/main/java/org/example/gateway/FallbackController.java

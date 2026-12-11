@@ -1,0 +1,8 @@
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/Main.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/UserServiceApp.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/dao/IUserDao.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/dao/UserDAO.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/dao/UserDaoImpl.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/model/User.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/service/UserService.java
+/workspaces/java-backend-basics/homework-2/src/main/java/org/example/util/HibernateUtil.java
